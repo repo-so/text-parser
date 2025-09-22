@@ -13,6 +13,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "compromise": "^14.14.4",
+    "compromise-dates": "^3.7.1",
     "cors": "^2.8.5",
     "express": "^5.1.0"
   },
